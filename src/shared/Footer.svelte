@@ -42,13 +42,13 @@
 			href: 'https://www.youtube.com/@followthebass',
 			icon: 'i-simple-icons-youtube'
 		},
-		{ label: 'Twitch', href: 'https://www.twitch.tv/stefanlikesdnb', icon: 'i-simple-icons-twitch' },
-		{
-			label: 'Facebook',
-			href: 'https://www.facebook.com/profile.php?id=61591551076334',
-			icon: 'i-simple-icons-facebook'
-		},
-		{ label: 'TikTok', href: 'https://www.tiktok.com/@stefanlikesdnb', icon: 'i-simple-icons-tiktok' }
+		// { label: 'Twitch', href: 'https://www.twitch.tv/stefanlikesdnb', icon: 'i-simple-icons-twitch' },
+		// {
+		// 	label: 'Facebook',
+		// 	href: 'https://www.facebook.com/profile.php?id=61591551076334',
+		// 	icon: 'i-simple-icons-facebook'
+		// },
+		// { label: 'TikTok', href: 'https://www.tiktok.com/@stefanlikesdnb', icon: 'i-simple-icons-tiktok' }
 	];
 
 </script>
