@@ -169,18 +169,26 @@ describe("file-backed content", () => {
   test("describes Stefan's current work and artistic restart", () => {
     const english = getProfile("artist", "stefan", "en").bio;
     const japanese = getProfile("artist", "stefan", "ja").bio;
-    expect(english).toContain("web developer reimagining himself");
+    expect(english).toContain("web developer, DJ, and event producer");
+    expect(english).toContain("supporting the bass music movement");
+    expect(english).toContain("COVID-19 pandemic");
+    expect(english).toContain("mobile DJ rig");
     expect(english).toContain("Da Nang");
-    expect(english).toContain("streaming on Twitch and YouTube live from My Khe beach");
+    expect(english).toContain("360° Follow The Bass");
+    expect(english).toContain("other DJs to take the center spot");
     expect(japanese).toContain("Stefan");
     expect(japanese).toContain("ウェブ開発者として働きながら");
+    expect(japanese).toContain("COVID-19のパンデミック後");
+    expect(japanese).toContain("機内持ち込みできるモバイルDJ機材");
     expect(japanese).toContain("ダナン");
     expect(japanese).toContain("ミーケービーチから");
+    expect(japanese).toContain("360°体験");
+    expect(japanese).toContain("ほかのDJにも中心でプレイする機会");
     for (const bio of [english, japanese]) {
       expect(bio).toContain("Twitch");
       expect(bio).toContain("YouTube");
       expect(bio).not.toContain("New Sound For Japan");
-      expect(bio).not.toContain("Follow The Bass");
+      expect(bio).toContain("Follow The Bass");
     }
   });
 
@@ -194,12 +202,20 @@ describe("file-backed content", () => {
       "utf8"
     );
     expect(english).toContain("New Sound For Japan");
+    expect(english).toContain("working as a web developer in Japan");
+    expect(english).toContain("After the COVID-19 pandemic");
+    expect(english).toContain("fits in my carry-on");
+    expect(english).toContain("other DJs, too");
     expect(english).toContain("Tokyo Bass Music");
     expect(english).toContain("live on Twitch");
     expect(english).not.toContain("buhrmi");
     expect(english).toContain("**Stefan:**");
     expect(english).toContain("/en/artists/stefan");
     expect(japanese).toContain("New Sound For Japan");
+    expect(japanese).toContain("ウェブ開発者として働きながら");
+    expect(japanese).toContain("COVID-19のパンデミック後");
+    expect(japanese).toContain("機内持ち込みできるモバイルDJ機材");
+    expect(japanese).toContain("ほかのDJにも中心でプレイする機会");
     expect(japanese).not.toContain("Stefan");
     expect(japanese).toContain("Tokyo Bass Music");
     expect(japanese).toContain("Twitchでライブ配信");
