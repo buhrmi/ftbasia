@@ -8,6 +8,7 @@
 <PageMeta meta={data.meta} />
 <EventShow
   profile={data.profile}
+  artists={data.artists}
   news={data.news}
   shows={data.shows}
   locale={data.locale}

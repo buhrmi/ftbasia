@@ -3,9 +3,9 @@
   import ProfileDetails from "~/shared/ProfileDetails.svelte";
   import TaggedNews from "~/shared/TaggedNews.svelte";
 
-  let { profile, news, locale } = $props();
+  let { profile, artists, news, locale } = $props();
 </script>
 
 <ProfileDetails {profile} {locale} profileType="events" slug={profile.slug} />
-<EventDetails {profile} {locale} />
+<EventDetails {profile} {artists} {locale} />
 <TaggedNews {news} {locale} entityType="event" />

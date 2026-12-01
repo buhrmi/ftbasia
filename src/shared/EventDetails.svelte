@@ -1,8 +1,11 @@
 <script>
-  import { profileAsset } from "~/profiles.js";
+  import { profileAsset, profileImage } from "~/profiles.js";
 
-  let { profile, locale } = $props();
+  let { profile, artists = [], locale } = $props();
 
+  const artistsByName = $derived(
+    new Map(artists.map((artist) => [artist.name.toLowerCase(), artist]))
+  );
   const flyer = $derived(
     profile.flyer ? profileAsset("events", profile.flyer) : undefined
   );
@@ -46,10 +49,30 @@
           <p class="mt-3 text-sm leading-relaxed text-neutral-400">{profile.description}</p>
         {/if}
         {#if profile.performers?.length}
-          <p class="mt-3 text-sm text-neutral-300">
-            <span class="text-neutral-500">{performerLabel}:</span>
-            {profile.performers.join(", ")}
-          </p>
+          <div class="mt-4">
+            <p class="text-sm text-neutral-500">{performerLabel}</p>
+            <div class="mt-2 flex flex-wrap items-center gap-2 text-sm">
+              {#each profile.performers as performer (performer)}
+                {@const artist = artistsByName.get(performer.toLowerCase())}
+                {@const image = artist ? profileImage("artists", artist.slug) : undefined}
+                {#if artist}
+                  <a
+                    href={artist.url}
+                    class="inline-flex items-center gap-2 rounded-full border border-white/15 py-1 pr-3 pl-1 text-neutral-300 hover:border-white/40 hover:text-white"
+                  >
+                    {#if image}
+                      <img src={image} alt="" class="h-7 w-7 rounded-full object-cover" />
+                    {/if}
+                    {performer}
+                  </a>
+                {:else}
+                  <span class="inline-flex items-center gap-2 rounded-full border border-white/15 px-3 py-1 text-neutral-300">
+                    {performer}
+                  </span>
+                {/if}
+              {/each}
+            </div>
+          </div>
         {/if}
         {#if profile.work?.length}
           <div class="mt-5">

@@ -1,5 +1,5 @@
 import { error } from "@sveltejs/kit";
-import { getProfile, getTaggedNews, pageMeta } from "~/contentData.server.js";
+import { getArtistIndex, getProfile, getTaggedNews, pageMeta } from "~/contentData.server.js";
 
 export function load({ params, url }) {
   const locale = params.locale ?? "ja";
@@ -9,6 +9,7 @@ export function load({ params, url }) {
   return {
     locale,
     profile,
+    artists: getArtistIndex(locale),
     news: getTaggedNews("event", profile.slug, locale),
     meta: pageMeta({
       title: profile.name,
