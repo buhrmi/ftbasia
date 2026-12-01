@@ -9,12 +9,21 @@
 
   const japanese = $derived(data.locale === "ja");
   const localePrefix = $derived(japanese ? "" : "/en");
-  const genres = [
-    { name: "Drum & Bass", style: "dnb" },
-    { name: "Dubstep", style: "dubstep" },
-    { name: "Trap", style: "trap" },
-    { name: "Hardstyle", style: "hardstyle" }
-  ];
+  const brandPillars = $derived(
+    japanese
+      ? [
+          { name: "360°スタイル", tone: "lime" },
+          { name: "ドラムンベース", tone: "violet" },
+          { name: "アーティスト中心", tone: "coral" },
+          { name: "東京から、その先へ", tone: "cyan" }
+        ]
+      : [
+          { name: "360°-style events", tone: "lime" },
+          { name: "Drum & Bass", tone: "violet" },
+          { name: "Artist-led lineups", tone: "coral" },
+          { name: "Tokyo & beyond", tone: "cyan" }
+        ]
+  );
 </script>
 
 <PageMeta meta={data.meta} />
@@ -24,11 +33,13 @@
     <h1 id="home-title" class="home-hero__title">Follow The Bass</h1>
     <img class="home-hero__logo" src={logo} alt="" fetchpriority="high" />
     <p class="home-hero__tagline">
-      Bass music culture in Tokyo and beyond.
+      {japanese
+        ? "東京から、その先へ。360°スタイルのドラムンベースイベント。"
+        : "360°-style drum & bass events in Tokyo and beyond."}
     </p>
-    <ul class="home-hero__genres" aria-label={japanese ? "ジャンル" : "Genres"}>
-      {#each genres as genre (genre.name)}
-        <li class="genre-badge genre-badge--{genre.style}">{genre.name}</li>
+    <ul class="home-hero__pillars" aria-label={japanese ? "ブランドの特色" : "Our focus"}>
+      {#each brandPillars as pillar (pillar.name)}
+        <li class="focus-badge focus-badge--{pillar.tone}">{pillar.name}</li>
       {/each}
     </ul>
   </section>
@@ -39,7 +50,7 @@
         <h2 id="upcoming-events-heading">{japanese ? "今後のイベント" : "Upcoming events"}</h2>
       </div>
       <a href={`${localePrefix}/events`}>
-        {japanese ? "過去のイベント" : "Event archive"}
+        {japanese ? "過去のイベント" : "Past events"}
         <span aria-hidden="true">↗</span>
       </a>
     </div>
@@ -64,12 +75,12 @@
       <p>{japanese ? "会場オーナー・マネージャーの皆さまへ" : "FOR VENUE OWNERS & MANAGERS"}</p>
       <h2 id="venue-cta-heading">
         {japanese
-          ? "Follow The Bassのイベントを開催しませんか？"
-          : "Bring a Follow The Bass night to your venue."}
+          ? "会場で、Follow The Bassの360°ドラムンベースイベントを開催しませんか？"
+          : "Bring a Follow The Bass 360° drum & bass event to your venue."}
       </h2>
     </div>
     <a href={`${localePrefix}/partners`}>
-      {japanese ? "パートナーについて" : "Explore partnerships"}
+      {japanese ? "会場パートナーについて" : "Venue partnerships"}
       <span aria-hidden="true">↗</span>
     </a>
   </section>
@@ -119,7 +130,7 @@
     margin-top: -2rem;
   }
 
-  .home-hero__genres {
+  .home-hero__pillars {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -129,8 +140,8 @@
     list-style: none;
   }
 
-  .genre-badge {
-        font-family: "Montserrat", sans-serif;
+  .focus-badge {
+    font-family: "Montserrat", sans-serif;
     border-radius: 9999px;
     padding: 0.45rem 0.85rem;
     font-size: 0.75rem;
@@ -138,32 +149,32 @@
     letter-spacing: 0.04em;
   }
 
-  .genre-badge--dnb {
+  .focus-badge--lime {
     border: 1px solid rgb(201 239 106 / 50%);
     background: rgb(201 239 106 / 12%);
     color: #d7f58c;
   }
 
-  .genre-badge--dubstep {
+  .focus-badge--violet {
     border: 1px solid rgb(184 147 255 / 50%);
     background: rgb(184 147 255 / 12%);
     color: #cfb5ff;
   }
 
-  .genre-badge--trap {
+  .focus-badge--coral {
     border: 1px solid rgb(255 151 121 / 50%);
     background: rgb(255 151 121 / 12%);
     color: #ffb09a;
   }
 
-  .genre-badge--hardstyle {
+  .focus-badge--cyan {
     border: 1px solid rgb(111 216 235 / 50%);
     background: rgb(111 216 235 / 12%);
     color: #9ce8f5;
   }
 
   @media (max-width: 420px) {
-    .home-hero__genres {
+    .home-hero__pillars {
       display: grid;
       grid-template-columns: repeat(2, max-content);
       gap: 0.5rem;

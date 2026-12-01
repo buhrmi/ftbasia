@@ -11,17 +11,17 @@
 					openSource: 'Follow The Bassのウェブサイトはオープンソースです。',
 					report: 'このページの問題を報告する',
 					venueLabel: '会場オーナー・マネージャーの皆さまへ',
-					venueHeading: 'Follow The Bassのイベントを開催しませんか？',
-					venueDescription: '会場パートナーとして、一緒に特別な夜を作りましょう。',
-					venueCta: 'パートナーについて'
+					venueHeading: '会場で360°スタイルのドラムンベースイベントを開催しませんか？',
+					venueDescription: '会場パートナーとして、Follow The Bassのイベントを一緒につくりましょう。',
+					venueCta: '会場パートナーについて'
 				}
 			: {
 					openSource: 'The Follow The Bass website is open source.',
 					report: 'Report an issue with this page',
 					venueLabel: 'For venue owners and managers',
-					venueHeading: 'Host a Follow The Bass night',
-					venueDescription: 'Partner with us to bring an unforgettable bass music event to your venue.',
-					venueCta: 'Explore venue partnerships'
+					venueHeading: 'Host a 360° drum & bass event with Follow The Bass',
+					venueDescription: 'Partner with us to bring our 360°-style events to your venue.',
+					venueCta: 'Venue partnerships'
 				}
 	);
 	const partnersUrl = $derived(locale === 'ja' ? '/partners' : '/en/partners');

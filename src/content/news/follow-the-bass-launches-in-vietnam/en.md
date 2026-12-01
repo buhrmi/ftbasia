@@ -1,12 +1,12 @@
 ---
-title: Follow The Bass is looking for venue partners in Da Nang
-description: Follow The Bass is preparing to bring international bass music artists to Da Nang and is looking for venue partners to make it happen.
+title: Follow The Bass is bringing 360° drum & bass events to Da Nang
+description: Follow The Bass is preparing 360°-style drum & bass events in Da Nang and looking for venue partners.
 published_at: 2026-11-02
 category: announcement
 ---
-Follow The Bass is preparing for its next chapter: bringing international bass music artists to **Da Nang, Vietnam**.
+Follow The Bass is preparing for its next chapter: bringing international drum & bass artists to **Da Nang, Vietnam** through 360°-style events.
 
-We are looking for local venues interested in hosting drum and bass, dubstep and other bass music nights. Our goal is to work closely with venue partners to create events that fit their space and connect Da Nang audiences with artists from around the world.
+We are looking for local venues interested in hosting these events. Our goal is to work closely with venue partners to create nights that fit their space and connect Da Nang audiences with artists from around the world.
 
 ## A partnership designed to keep venue costs low
 
@@ -18,6 +18,6 @@ We want venue partners to be able to focus on what they do best: welcoming audie
 
 ## Looking for the right venue
 
-We are keen to hear from Da Nang venues with an interest in electronic music and a welcoming atmosphere. If you are an owner or manager and would like to explore hosting a Follow The Bass night, let's talk about your space, the event format and what could work for your audience.
+We are keen to hear from Da Nang venues with an interest in electronic music and a welcoming atmosphere. If you are an owner or manager and would like to explore hosting a 360°-style drum & bass event, let's talk about your space, the event format and what could work for your audience.
 
 [Explore venue partnerships](/partners) or [contact us on Zalo](https://zalo.me/0869344003) to start a conversation.

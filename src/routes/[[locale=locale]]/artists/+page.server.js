@@ -11,8 +11,8 @@ export function load({ params, url }) {
       title: `${title} — Follow The Bass`,
       description:
         locale === "ja"
-          ? "Follow The Bassで紹介するベースミュージックのアーティスト。"
-          : "Artists featured on Follow The Bass, with profiles and information about their work.",
+          ? "Follow The Bassの360°スタイルのドラムンベースイベントを彩るアーティストのプロフィール。"
+          : "Meet the artists featured in Follow The Bass 360° drum & bass events.",
       locale,
       url
     })

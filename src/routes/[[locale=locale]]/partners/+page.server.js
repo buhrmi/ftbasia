@@ -2,7 +2,10 @@ import { pageMeta } from "~/contentData.server.js";
 
 export function load({ params, url }) {
   const locale = params.locale ?? "ja";
-  const title = locale === "ja" ? "会場パートナー" : "Venue partnerships";
+  const title =
+    locale === "ja"
+      ? "会場パートナー — 360°ドラムンベースイベント"
+      : "360° Drum & Bass Venue Partnerships";
 
   return {
     locale,
@@ -10,8 +13,8 @@ export function load({ params, url }) {
       title: `${title} — Follow The Bass`,
       description:
         locale === "ja"
-          ? "会場オーナー・マネージャーの皆さまへ。Follow The Bassのイベント開催についてご相談ください。"
-          : "Bring a Follow The Bass night to your venue. Get in touch to explore an event partnership.",
+          ? "Follow The Bassの360°スタイルのドラムンベースイベントを、あなたの会場で。会場パートナーについてご相談ください。"
+          : "Host a Follow The Bass 360°-style drum & bass event. Explore a venue partnership.",
       locale,
       url
     })

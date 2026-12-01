@@ -394,10 +394,10 @@ export function localizedNewsIndexMeta(locale) {
   return locale === "en"
     ? {
         title: "News — Follow The Bass",
-        description: "Interviews, announcements and stories from Follow The Bass."
+        description: "Updates on Follow The Bass 360° drum & bass events, artists, and the scene."
       }
     : {
         title: "ニュース — Follow The Bass",
-        description: "Follow The Bassのインタビュー、お知らせ、ストーリー。"
+        description: "Follow The Bassの360°スタイルのドラムンベースイベントや、アーティスト、シーンの最新情報。"
       };
 }

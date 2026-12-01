@@ -11,12 +11,16 @@
 
 <main class="content-index content-index--artists content-index--full">
   <header class="content-index__heading">
-    <p class="content-index__eyebrow">{japanese ? "Follow The Bass · ベースミュージック" : "Follow The Bass · Bass music"}</p>
+    <p class="content-index__eyebrow">
+      {japanese
+        ? "Follow The Bass · 360°スタイルのドラムンベースイベント"
+        : "Follow The Bass · 360° Drum & Bass Events"}
+    </p>
     <h1 class="content-index__title">{japanese ? "アーティスト" : "Artists"}</h1>
     <p class="content-index__intro">
       {japanese
-        ? "注目アーティストのプロフィールや活動情報を紹介します。"
-        : "Discover artists featured on Follow The Bass and learn more about their work."}
+        ? "Follow The Bassのイベントに出演するアーティストのプロフィールや活動をご紹介します。"
+        : "Meet the artists featured in Follow The Bass events and explore their work."}
     </p>
   </header>
 

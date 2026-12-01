@@ -19,10 +19,15 @@
     <a class="site-brand" href={locale === "en" ? "/en" : "/"} aria-label={SITE_NAME}>
       <span class="site-brand__copy">
         <span class="site-brand__name">Follow The Bass</span>
-        <span class="site-brand__caption">Bass culture · Tokyo &amp; beyond</span>
+        <span class="site-brand__caption">
+          {locale === "ja"
+            ? "360°スタイルのドラムンベースイベント · 東京から、その先へ"
+            : "360° Drum & Bass Events · Tokyo &amp; beyond"}
+        </span>
       </span>
     </a>
     <nav class="site-nav" aria-label={locale === "ja" ? "メインナビゲーション" : "Main navigation"}>
+      <a href={`${localePrefix}/events`}>{locale === "ja" ? "イベント" : "Events"}</a>
       <a href={`${localePrefix}/news`}>{locale === "ja" ? "ニュース" : "News"}</a>
       <div
         class="language-toggle"
