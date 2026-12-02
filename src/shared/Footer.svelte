@@ -11,7 +11,7 @@
 					openSource: 'Follow The Bassのウェブサイトはオープンソースです。',
 					report: 'このページの問題を報告する',
 					venueLabel: '会場オーナー・マネージャーの皆さまへ',
-					venueHeading: '会場で360°スタイルのドラムンベースイベントを開催しませんか？',
+					venueHeading: '会場で360°スタイルのベースミュージックイベントを開催しませんか？',
 					venueDescription: '会場パートナーとして、Follow The Bassのイベントを一緒につくりましょう。',
 					venueCta: '会場パートナーについて'
 				}
@@ -19,8 +19,8 @@
 					openSource: 'The Follow The Bass website is open source.',
 					report: 'Report an issue with this page',
 					venueLabel: 'For venue owners and managers',
-					venueHeading: 'Host a 360° drum & bass event with Follow The Bass',
-					venueDescription: 'Partner with us to bring our 360°-style events to your venue.',
+					venueHeading: 'Host a 360° bass music event with Follow The Bass',
+					venueDescription: 'Partner with us to bring our 360°-style bass music events to your venue.',
 					venueCta: 'Venue partnerships'
 				}
 	);

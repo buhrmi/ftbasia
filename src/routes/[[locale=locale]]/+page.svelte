@@ -12,16 +12,14 @@
   const brandPillars = $derived(
     japanese
       ? [
-          { name: "360°スタイル", tone: "lime" },
-          { name: "ドラムンベース", tone: "violet" },
-          { name: "アーティスト中心", tone: "coral" },
-          { name: "東京から、その先へ", tone: "cyan" }
+          { name: "ドラムンベース", tone: "lime" },
+          { name: "ダブステップ", tone: "violet" },
+          { name: "テクノ", tone: "coral" }
         ]
       : [
-          { name: "360°-style events", tone: "lime" },
-          { name: "Drum & Bass", tone: "violet" },
-          { name: "Artist-led lineups", tone: "coral" },
-          { name: "Tokyo & beyond", tone: "cyan" }
+          { name: "Drum'n'Bass", tone: "lime" },
+          { name: "Dubstep", tone: "violet" },
+          { name: "Techno", tone: "coral" }
         ]
   );
 </script>
@@ -34,10 +32,10 @@
     <img class="home-hero__logo" src={logo} alt="" fetchpriority="high" />
     <p class="home-hero__tagline">
       {japanese
-        ? "東京から、その先へ。360°スタイルのドラムンベースイベント。"
-        : "360°-style drum & bass events in Tokyo and beyond."}
+        ? "東京から、その先へ。360°スタイルのベースミュージックイベント。"
+        : "360°-style bass music events in Tokyo and beyond."}
     </p>
-    <ul class="home-hero__pillars" aria-label={japanese ? "ブランドの特色" : "Our focus"}>
+    <ul class="home-hero__pillars" aria-label={japanese ? "ジャンル" : "Genres"}>
       {#each brandPillars as pillar (pillar.name)}
         <li class="focus-badge focus-badge--{pillar.tone}">{pillar.name}</li>
       {/each}
@@ -75,8 +73,8 @@
       <p>{japanese ? "会場オーナー・マネージャーの皆さまへ" : "FOR VENUE OWNERS & MANAGERS"}</p>
       <h2 id="venue-cta-heading">
         {japanese
-          ? "会場で、Follow The Bassの360°ドラムンベースイベントを開催しませんか？"
-          : "Bring a Follow The Bass 360° drum & bass event to your venue."}
+          ? "会場で、Follow The Bassの360°ベースミュージックイベントを開催しませんか？"
+          : "Bring a Follow The Bass 360° bass music event to your venue."}
       </h2>
     </div>
     <a href={`${localePrefix}/partners`}>

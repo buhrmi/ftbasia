@@ -13,8 +13,8 @@
   <header class="content-index__heading">
     <p class="content-index__eyebrow">
       {japanese
-        ? "Follow The Bass · 360°スタイルのドラムンベースイベント"
-        : "Follow The Bass · 360° Drum & Bass Events"}
+        ? "Follow The Bass · 360°スタイルのベースミュージックイベント"
+        : "Follow The Bass · 360° Bass Music Events"}
     </p>
     <h1 class="content-index__title">{japanese ? "アーティスト" : "Artists"}</h1>
     <p class="content-index__intro">

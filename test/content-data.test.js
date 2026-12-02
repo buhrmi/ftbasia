@@ -174,7 +174,7 @@ describe("file-backed content", () => {
     expect(english).toContain("COVID-19 pandemic");
     expect(english).toContain("mobile DJ rig");
     expect(english).toContain("Da Nang");
-    expect(english).toContain("360° Follow The Bass");
+    expect(english).toContain("360° bass music experience");
     expect(english).toContain("other DJs to take the center spot");
     expect(japanese).toContain("Stefan");
     expect(japanese).toContain("ウェブ開発者として働きながら");
@@ -182,7 +182,7 @@ describe("file-backed content", () => {
     expect(japanese).toContain("機内持ち込みできるモバイルDJ機材");
     expect(japanese).toContain("ダナン");
     expect(japanese).toContain("ミーケービーチから");
-    expect(japanese).toContain("360°体験");
+    expect(japanese).toContain("360°スタイルのベースミュージック体験");
     expect(japanese).toContain("ほかのDJにも中心でプレイする機会");
     for (const bio of [english, japanese]) {
       expect(bio).toContain("Twitch");

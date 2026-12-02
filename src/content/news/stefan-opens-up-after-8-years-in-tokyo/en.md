@@ -1,6 +1,6 @@
 ---
-title: Follow The Bass founder Stefan on building 360° drum & bass events
-description: From a carry-on DJ rig in Da Nang to a 360° event concept that gives other DJs the chance to play at its center.
+title: Follow The Bass founder Stefan on building 360° bass music events
+description: From a carry-on DJ rig in Da Nang to a 360° bass music concept that gives other DJs the chance to play at its center.
 published_at: 2026-10-30
 category: interview
 tags:
@@ -9,7 +9,7 @@ tags:
 ---
 Follow The Bass founder **Stefan** spent more than eight years in Tokyo's music scene, working as a web developer in Japan while supporting the bass music movement through events and international artist bookings.
 
-> **Brand update:** Follow The Bass now specializes in 360°-style drum & bass events. The interview below reflects the brand's direction at the time of publication.
+> **Brand update:** Follow The Bass now specializes in 360°-style bass music events. The interview below reflects the brand's direction at the time of publication.
 
 In 2014, Stefan founded **New Sound For Japan**, a project that brought international bass artists to Tokyo. It is now dormant, and Follow The Bass is its spiritual successor. Stefan is now based in Da Nang, Vietnam, where he performs with a mobile DJ rig he began using after the COVID-19 pandemic.
 

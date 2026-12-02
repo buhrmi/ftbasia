@@ -9,8 +9,8 @@
   const title = $derived(japanese ? "ニュース" : "News");
   const intro = $derived(
     japanese
-      ? "Follow The Bassの360°スタイルのドラムンベースイベントや、アーティスト、シーンの最新情報。"
-      : "Updates on Follow The Bass 360° drum & bass events, artists, and the scene."
+      ? "Follow The Bassの360°スタイルのベースミュージックイベントや、アーティスト、シーンの最新情報。"
+      : "Updates on Follow The Bass 360° bass music events, artists, and the scene."
   );
   const readLabel = $derived(japanese ? "記事を読む" : "Read story");
 </script>
@@ -31,8 +31,8 @@
   <header class="content-index__heading">
     <p class="content-index__eyebrow">
       {japanese
-        ? "Follow The Bass · 360°スタイルのドラムンベースイベント"
-        : "Follow The Bass · 360° Drum & Bass Events"}
+        ? "Follow The Bass · 360°スタイルのベースミュージックイベント"
+        : "Follow The Bass · 360° Bass Music Events"}
     </p>
     <svelte:element
       this={compact ? "h2" : "h1"}

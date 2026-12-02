@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>{meta.title || "360° Drum & Bass Events in Tokyo & Beyond | Follow The Bass"}</title>
+  <title>{meta.title || "360° Bass Music Events in Tokyo & Beyond | Follow The Bass"}</title>
   {#if meta.description}
     <meta name="description" content={meta.description} />
   {/if}

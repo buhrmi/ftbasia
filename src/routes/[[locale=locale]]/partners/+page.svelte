@@ -11,9 +11,9 @@
 <main class="partners-page">
   {#if japanese}
     <p class="eyebrow">会場オーナー・マネージャーの皆さまへ</p>
-    <h1>360°スタイルのドラムンベースイベントを、あなたの会場で。</h1>
+    <h1>360°スタイルのベースミュージックイベントを、あなたの会場で。</h1>
     <p class="intro">
-      Follow The Bassは、360°スタイルのドラムンベースイベントを専門に企画・制作しています。開催にご興味のある会場オーナー・マネージャーの皆さま、ぜひご連絡ください。海外アーティストの招聘に伴う書類やビザ、渡航・宿泊の手配、会場との調整など、運営面をまとめてサポートします。ブッキング自体は提携するブッキング会社が担い、これらの費用を会場にご負担いただくことはありません。
+      Follow The Bassは、360°スタイルのベースミュージックイベントを企画・制作しています。開催にご興味のある会場オーナー・マネージャーの皆さま、ぜひご連絡ください。海外アーティストの招聘に伴う書類やビザ、渡航・宿泊の手配、会場との調整など、運営面をまとめてサポートします。ブッキング自体は提携するブッキング会社が担い、これらの費用を会場にご負担いただくことはありません。
     </p>
     <p class="intro intro--compact">
       イベント費用はチケット収入から回収します。収入が費用に満たない場合の不足分もFollow The Bassが負担し、会場に金銭的なリスクを求めません。会場の空間と雰囲気に合った夜を、実務と費用面を担いながら一緒につくります。
@@ -64,7 +64,7 @@
       <ul>
         <li>過去の来日公演で、書類と現場の実務を経験しているため、トラブルの予測が立てやすい。</li>
         <li>費用やリスクを会場様に残さず、チケット収入から回収する構造で進められる。</li>
-        <li>360°スタイルのドラムンベースイベントを専門に、会場やオーディエンスに合った一夜を一緒につくる。</li>
+        <li>360°スタイルのベースミュージックイベントを企画し、会場やオーディエンスに合った一夜を一緒につくる。</li>
       </ul>
     </section>
 
@@ -79,9 +79,9 @@
     </div>
   {:else}
     <p class="eyebrow">For venue owners and managers</p>
-    <h1>Host a 360°-style drum &amp; bass event at your venue.</h1>
+    <h1>Host a 360°-style bass music event at your venue.</h1>
     <p class="intro">
-      Follow The Bass specializes in 360°-style drum &amp; bass events. If you run a venue and are interested in hosting one, we’d love to hear from you. We coordinate overseas artist logistics — from paperwork and visas to travel, accommodation, and venue communication. Artist bookings are handled by our booking partners, and your venue is not asked to cover those costs.
+      Follow The Bass specializes in 360°-style bass music events. If you run a venue and are interested in hosting one, we’d love to hear from you. We coordinate overseas artist logistics — from paperwork and visas to travel, accommodation, and venue communication. Artist bookings are handled by our booking partners, and your venue is not asked to cover those costs.
     </p>
     <p class="intro intro--compact">
       Event costs are recouped through ticket revenue. If ticket sales fall short, Follow The Bass takes responsibility for the shortfall rather than passing that financial risk to the venue. We bring the event production and logistics; your venue brings the space and local knowledge.
@@ -132,7 +132,7 @@
       <ul>
         <li>We’ve already handled the operational side of overseas artist bookings, so we know what needs to be in place before doors open.</li>
         <li>You avoid carrying the cost or legal risk associated with travel, visas, and last-minute production issues.</li>
-        <li>We specialize in 360°-style drum &amp; bass events and can help shape the right night for your venue and audience.</li>
+        <li>We produce 360°-style bass music events and can help shape the right night for your venue and audience.</li>
       </ul>
     </section>
 

@@ -21,8 +21,8 @@
         <span class="site-brand__name">Follow The Bass</span>
         <span class="site-brand__caption">
           {locale === "ja"
-            ? "360°スタイルのドラムンベースイベント · 東京から、その先へ"
-            : "360° Drum & Bass Events · Tokyo &amp; beyond"}
+            ? "360°スタイルのベースミュージックイベント · 東京から、その先へ"
+            : "360° Bass Music Events · Tokyo &amp; beyond"}
         </span>
       </span>
     </a>
