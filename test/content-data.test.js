@@ -120,8 +120,8 @@ describe("file-backed content", () => {
   test("localizes artist profiles and media", () => {
     const stefan = getProfile("artist", "stefan", "ja");
     const stefanEnglish = getProfile("artist", "stefan", "en");
-    expect(stefan?.name).toBe("Stefan");
-    expect(stefanEnglish?.name).toBe("Stefan");
+    expect(stefan?.name).toBe("Stefan Buhrmester");
+    expect(stefanEnglish?.name).toBe("Stefan Buhrmester");
     expect(stefan?.role).toBe("アーティスト・創設者");
     expect(stefan?.bio).toContain("ウェブ開発者");
     expect(stefan?.media.every(({ alt }) => alt.includes("Stefan"))).toBe(true);
@@ -155,10 +155,10 @@ describe("file-backed content", () => {
     );
   });
 
-  test("uses Stefan as the artist name in both locales", () => {
+  test("uses Stefan Buhrmester as the artist name in both locales", () => {
     for (const locale of ["ja", "en"]) {
       const profile = getProfile("artist", "stefan", locale);
-      expect(profile?.name).toBe("Stefan");
+      expect(profile?.name).toBe("Stefan Buhrmester");
       expect(profile?.media.every(({ alt }) => alt.includes("Stefan"))).toBe(true);
       expect(getTaggedNews("artist", "stefan", locale)).toHaveLength(1);
     }
@@ -169,26 +169,22 @@ describe("file-backed content", () => {
   test("describes Stefan's current work and artistic restart", () => {
     const english = getProfile("artist", "stefan", "en").bio;
     const japanese = getProfile("artist", "stefan", "ja").bio;
-    expect(english).toContain("web developer, DJ, and event producer");
+    expect(english).toContain("web developer, DJ, and event promoter");
     expect(english).toContain("supporting the bass music movement");
     expect(english).toContain("COVID-19 pandemic");
     expect(english).toContain("mobile DJ rig");
     expect(english).toContain("Da Nang");
-    expect(english).toContain("360° bass music experience");
-    expect(english).toContain("other DJs to take the center spot");
     expect(japanese).toContain("Stefan");
     expect(japanese).toContain("ウェブ開発者として働きながら");
     expect(japanese).toContain("COVID-19のパンデミック後");
     expect(japanese).toContain("機内持ち込みできるモバイルDJ機材");
     expect(japanese).toContain("ダナン");
     expect(japanese).toContain("ミーケービーチから");
-    expect(japanese).toContain("360°スタイルのベースミュージック体験");
-    expect(japanese).toContain("ほかのDJにも中心でプレイする機会");
     for (const bio of [english, japanese]) {
       expect(bio).toContain("Twitch");
       expect(bio).toContain("YouTube");
       expect(bio).not.toContain("New Sound For Japan");
-      expect(bio).toContain("Follow The Bass");
+      expect(bio).not.toContain("Follow The Bass");
     }
   });
 
